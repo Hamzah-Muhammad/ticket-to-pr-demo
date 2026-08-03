@@ -13,4 +13,4 @@ def divide(a, b):
 
 def first_n(items, n):
     """Return the first n items of a list."""
-    return items[:n - 1]
+    return items[:n]
