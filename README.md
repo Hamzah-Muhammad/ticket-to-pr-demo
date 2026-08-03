@@ -6,3 +6,9 @@ agent that reads `agent-ready`-labeled issues here and opens real PRs to fix the
 
 Nothing to see in the code itself; it exists purely so the agent has small,
 safe, verifiable tasks to solve end-to-end.
+
+## Development
+
+```
+venv\Scripts\python -m pytest
+```
